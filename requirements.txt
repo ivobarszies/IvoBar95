@@ -1,0 +1,8 @@
+playwright>=1.40.0
+img2pdf>=0.5.1
+pypdf>=4.0.0
+edge-tts>=6.1.0
+Pillow>=10.0.0
+mega.py>=1.0.8
+# system package: ffmpeg (used to seamlessly merge narration chunks)
+# if mega.py fails on Python 3.12: pip install 'tenacity==8.2.3'

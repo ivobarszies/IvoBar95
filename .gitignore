@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+screenshots/
+output/
+*.png
+*.pdf
+*.mp3
+.DS_Store
